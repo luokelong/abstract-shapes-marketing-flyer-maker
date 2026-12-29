@@ -1,0 +1,8 @@
+{
+  "name": "Abstract Shapes Marketing Flyer Maker",
+  "description": "Customize brand mark, headline, services, contact & themes in a 100% vector printable marketing flyer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
